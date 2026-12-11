@@ -23,7 +23,7 @@ export const maps = [
   {
     id: 'edgefieldRoad',
     name: '42 Edgefield Road',
-    imgName: 'edgefield',
+    imgName: 'edgefield_new',
     scale: 's'
   },
   {
@@ -3305,6 +3305,14 @@ export const challenges = [
         {
           "name": "三腳架",
           "tier": 2
+        },
+        {
+          "name": "錄音機",
+          "tier": 1
+        },
+        {
+          "name": "探測杖",
+          "tier": 1
         }
       ]
     },

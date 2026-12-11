@@ -7,7 +7,7 @@ import { challenges } from './data';
 // 依圖片順序排列裝備（顏色僅與道具 tier 相關：T1 黑 / T2 藍 / T3 紅）
 const EQUIP_ORDER = [
   '點陣投影儀', 'EMF讀取儀', '鬼魂筆記', '通靈盒', '溫度計',
-  '紫外線燈光', '攝像機', '手電筒', '十字架','探測杖', '火光', '頭戴設備', '點火器',
+  '紫外線燈光', '攝像機', '手電筒', '十字架', '探測杖', '火光', '頭戴設備', '點火器',
   '薰香', '運動傳感器', '收音器', '相機', '鹽', '理智藥',
   '錄音機', '聲音傳感器', '三腳架',
 ];
@@ -67,7 +67,7 @@ export default function Challenges() {
           <div className="section-title">每周挑戰</div>
         </div>
         <div className='desc-area'>
-          <div className='desc-content'>挑戰模式以專家難度為基礎調整，獎勵調整數固定為 1 倍。完成指定地圖的每週任務可獲得 $5,000 與 5,000 XP。每周一 08:00 輪換。</div>
+          <div className='desc-content'>挑戰模式以專家難度為基礎調整，獎勵倍數固定為 1 倍。完成指定地圖的每週任務 3 次可獲得 $5,000 與 5,000 XP。每周一 08:00 輪換。</div>
 
           {sorted.map(ch => (
             <div key={ch.index} className='desc-block challenge-block' id={ch.index}>
