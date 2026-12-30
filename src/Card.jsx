@@ -46,7 +46,7 @@ export function GhostCard({ ghost }) {
 export function MapCard({ map }) {
   return (
     <Link to={`/maps/${map.id}`} className="map-card">
-      <div className="map-name">{map.name}</div>
+      <div className="map-name">{map.name}{map.tag && (<span className="map-name-tag">{map.tag}</span>)}</div>
       <div className="map-img-grid">
         <img src={`${import.meta.env.BASE_URL}maps/${map.imgName}.png`} alt={map.id}/>
       </div>

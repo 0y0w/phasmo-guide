@@ -33,7 +33,7 @@ function mergeMissingEquips(equips) {
 // 本週挑戰計算：每周一 08:00 輪換，26 個挑戰循環
 // 錨點：2026-01-05（週一）顯示 index 1 的挑戰；此後每過一週 index +1（循環）
 // 若輪換順序與實況不符，只需調整此錨點日期即可校正
-const ANCHOR_MONDAY = new Date('2025-12-29T08:00:00+08:00');
+const ANCHOR_MONDAY = new Date('2025-12-22T08:00:00+08:00');
 
 function getCurrentChallengeIndex() {
   const now = new Date();

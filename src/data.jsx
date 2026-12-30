@@ -24,7 +24,8 @@ export const maps = [
     id: 'edgefieldRoad',
     name: '42 Edgefield Road',
     imgName: 'edgefield_new',
-    scale: 's'
+    scale: 's',
+    tag: 'new'
   },
   {
     id: 'ridgeviewCourt',
@@ -3759,7 +3760,7 @@ export const challenges = [
         },
         {
           "name": "紫外線燈光",
-          "tier": 2
+          "tier": 1
         },
         {
           "name": "鬼魂筆記",
@@ -3780,6 +3781,140 @@ export const challenges = [
         {
           "name": "三腳架",
           "tier": 1
+        },
+        {
+          "name": "錄音機",
+          "tier": 1
+        },
+        {
+          "name": "探測杖",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "name": "速通！",
+      "description": "也許你可以開始計時，看看能多快探明鬼魂類型。",
+      "map": "6 Tanglewood Drive",
+      "map_id": "tanglewoodDrive",
+      "map_zh": "",
+      "difficulty": [
+        {
+          "玩家移動速度": "150%"
+        },
+        {
+          "遊蕩頻率": "低"
+        },
+        {
+          "變更鬼魂房間": "無"
+        },
+        {
+          "活動等級": "高"
+        },
+        {
+          "事件頻率": "高"
+        },
+        {
+          "獵殺時間": "高"
+        },
+        {
+          "開局敞開的門": "無"
+        },
+        {
+          "躲藏點數量": "低"
+        },
+        {
+          "開局打開電閘": "開"
+        },
+        {
+          "詛咒之物": "全部"
+        }
+      ],
+      "available_equipment": [
+        {
+          "name": "頭戴設備",
+          "tier": 3
+        },
+        {
+          "name": "理智藥",
+          "tier": 3
+        },
+        {
+          "name": "點火器",
+          "tier": 3
+        },
+        {
+          "name": "運動傳感器",
+          "tier": 3
+        },
+        {
+          "name": "火光",
+          "tier": 3
+        },
+        {
+          "name": "收音器",
+          "tier": 3
+        },
+        {
+          "name": "薰香",
+          "tier": 3
+        },
+        {
+          "name": "鹽",
+          "tier": 3
+        },
+        {
+          "name": "十字架",
+          "tier": 3
+        },
+        {
+          "name": "聲音傳感器",
+          "tier": 3
+        },
+        {
+          "name": "EMF讀取儀",
+          "tier": 3
+        },
+        {
+          "name": "相機",
+          "tier": 3
+        },
+        {
+          "name": "通靈盒",
+          "tier": 3
+        },
+        {
+          "name": "溫度計",
+          "tier": 3
+        },
+        {
+          "name": "紫外線燈光",
+          "tier": 3
+        },
+        {
+          "name": "鬼魂筆記",
+          "tier": 3
+        },
+        {
+          "name": "點陣投影儀",
+          "tier": 3
+        },
+        {
+          "name": "手電筒",
+          "tier": 3
+        },
+        {
+          "name": "攝像機",
+          "tier": 3
+        },
+        {
+          "name": "三腳架",
+          "tier": 3
+        },
+        {
+          "name": "錄音機",
+          "tier": 3
         }
       ]
     }

@@ -7,11 +7,9 @@ import { ghostContentMap } from './ghosts/content';
 import './ghosts/Inline.css';
 
 export default function App() {
-  // hash 跳轉處理：頁面渲染完成後滾動到對應鬼魂區塊（如 /#aswang）
   useEffect(() => {
     const hash = window.location.hash;
     if (!hash) return;
-    // 稍等渲染完成再滾動
     const timer = setTimeout(() => {
       const el = document.getElementById(hash.slice(1));
       if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -28,7 +26,6 @@ export default function App() {
           <h1 className="section-title">鬼魂</h1>
         </div>
 
-        {/* 所有鬼魂依序直接展開，內容(jsx)原封不動內嵌，點擊仍可跳詳細頁 */}
         {ghostsData.map(ghost => {
           const CustomContent = ghostContentMap[ghost.id];
           return (
